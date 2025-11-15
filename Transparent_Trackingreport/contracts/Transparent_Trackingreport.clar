@@ -100,7 +100,6 @@
     (ok new-id)
   )
 )
-
 ;; Add Event to Tracking Item
 (define-public (add-tracking-event
     (tracking-id uint)
