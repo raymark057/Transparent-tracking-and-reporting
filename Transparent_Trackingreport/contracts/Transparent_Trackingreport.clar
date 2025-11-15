@@ -67,7 +67,6 @@
     )
   )
 )
-
 ;; Tracking Item Functions
 (define-public (create-tracking-item 
     (item-name (string-ascii 100))
