@@ -142,7 +142,6 @@
     (ok new-event-id)
   )
 )
-
 ;; Update Status
 (define-public (update-status
     (tracking-id uint)
