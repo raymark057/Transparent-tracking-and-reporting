@@ -166,7 +166,6 @@
     (ok true)
   )
 )
-
 ;; Transfer Ownership
 (define-public (transfer-ownership
     (tracking-id uint)
