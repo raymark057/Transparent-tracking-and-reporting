@@ -45,7 +45,6 @@
   { reporter: principal }
   { is-authorized: bool }
 )
-
 ;; Authorization Functions
 (define-public (authorize-reporter (reporter principal))
   (begin
